@@ -3,22 +3,19 @@
 ### I'm NN
 - Bachelor's Student
 - My major is **Data Science**.
-- I'm interested in **Machine Learning** and **Small data Analysis**.
+- I'm interested in **Machine Learning**.
 
 ### My Skill
 
-![](https://skillicons.dev/icons?i=py,next,react,tailwind,js,ts,firebase,ubuntu)
+![](https://skillicons.dev/icons?i=py,postgres,html,css,js,ts,react)
   
-### Now Training
-
-![](https://skillicons.dev/icons?i=postgres,react,tailwind,docker)
-
 ### My Activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nayohiba5982-gif&theme=vue-dark&show_icons=true&hide_rank=true" alt="GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayohiba5982-gif&layout=donut&theme=vue-dark" alt="Top Langs" height="175" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nn3247&theme=discord_old_blurple" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nayohiba5982-gif&theme=vue-dark" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nn3247&theme=discord_old_blurple" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nn3247&theme=discord_old_blurple" />
 </p>
