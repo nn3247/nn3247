@@ -12,7 +12,7 @@
 
 ### ☆ My Skill
 
-![](https://skillicons.dev/icons?i=py,postgres,html,css,js,ts,react,ubuntu)
+![](https://skillicons.dev/icons?i=py,html,css,js,ts,react,ubuntu)
   
 ### ☆ My Activity
 
